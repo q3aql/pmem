@@ -14,7 +14,7 @@ pmem is a Python3 script for show memory of all processes & total system memory
   * Open the terminal and type the following comands:
     
     ```shell
-    $ git clone https://github.com/asdo92/pmem
+    $ git clone https://github.com/dmesg00/pmem
     $ cd pmem
     $ pip3 install psutil
     $ sudo make install
